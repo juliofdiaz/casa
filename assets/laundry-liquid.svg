@@ -1,6 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 350" fill="none">
   <title>Laundry liquid</title>
   <defs>
+    <!-- One ink, in the same 570 × 372 box as the printed maker mark.
+         The product heading also uses this symbol. -->
+    <symbol id="maker" viewBox="115 214 570 372" fill="currentColor" stroke="none">
+      <path id="letter-e" d="M121 218H225Q230 218 230 223V250Q230 255 225 255H158V285H217Q222 285 222 290V318Q222 323 217 323H158V356H225Q230 356 230 361V389Q230 394 225 394H121Q117 394 117 389V223Q117 218 121 218Z"/>
+      <path d="M374 237Q376 234 372 231C357 222 340 217 321 217C271 217 232 257 232 307C232 358 272 397 321 397C339 397 356 392 371 383Q375 381 372 377L355 349Q353 345 349 347C340 353 331 356 321 356C294 356 273 334 273 307S294 259 321 259Q337 259 350 268Q354 270 357 266Z"/>
+      <path fill-rule="evenodd" d="M449 216a85.5 91.2 0 1 0 0 182.4a85.5 91.2 0 1 0 0-182.4M449 257a45.7 50.2 0 1 0 0 100.4a45.7 50.2 0 1 0 0-100.4"/>
+      <path d="M121 408H154Q159 408 160 413L187 502L214 413Q215 408 220 408H253Q259 408 257 415L205 580Q204 584 200 584H174Q169 584 168 580L116 415Q114 408 121 408Z"/>
+      <use href="#letter-e" x="148.5" y="190.5"/>
+      <path fill-rule="evenodd" d="M395 407H455C495 407 520 425 520 460C520 485 507 503 484 509L527 577Q531 584 524 584H486Q482 584 480 580L440 512H431V579Q431 584 426 584H395Q390 584 390 579V412Q390 407 395 407ZM431 441V475H458Q474 475 474 458Q474 441 458 441Z"/>
+      <path id="petal" d="M611 447C607 437 601 430 601 424a11.6 11.6 0 0 1 23.2 0c0 6-6 13-10 23q-1.6 3-3.2 0Z"/>
+      <use href="#petal" transform="rotate(60 612.6 452)"/>
+      <use href="#petal" transform="rotate(120 612.6 452)"/>
+      <use href="#petal" transform="rotate(180 612.6 452)"/>
+      <use href="#petal" transform="rotate(240 612.6 452)"/>
+      <use href="#petal" transform="rotate(300 612.6 452)"/>
+      <path d="M610 580Q610 587 604 583L555 548C529 529 541 486 575 486C595 486 610 501 610 521ZM616 580Q616 587 622 583L671 548C697 529 685 486 651 486C631 486 616 501 616 521Z"/>
+      <path d="M665 575H673V577H670V584H668V577H665ZM674 575H677L679 581L681 575H684V584H682V577L680 584H678L676 577V584H674Z"/>
+    </symbol>
     <linearGradient id="glass">
       <stop stop-color="#bdc2b2"/><stop offset=".04" stop-color="#edf0e7"/>
       <stop offset=".16" stop-color="#f9f9f4"/><stop offset=".5" stop-color="#eff0e9"/>
@@ -43,14 +61,12 @@
     <path d="M55 11q26-4 52 0v10q-26-3-52 0Z" fill="url(#rim)" stroke="none"/>
     <path d="M56 10q12-2 28-2" stroke="white" opacity=".7"/>
     <path d="M40 168q41-4 82 0v98q-41 5-82 0Z" fill="url(#label)" stroke-width="1.1"/>
-    <g stroke-width="1.25">
-      <path d="M69 180l3 11h18l3-11m-23 3q3-2.5 5.5 0t5.5 0 5.5 0 5.5 0"/>
-      <path d="M51 208h60m-60 35h60"/>
-    </g>
+    <path d="M51 208h60m-60 35h60" stroke-width="1.25"/>
   </g>
+  <use href="#maker" x="68" y="174" width="26" height="17" color="#414d2f"/>
   <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle" fill="#242620">
     <text x="81" y="202" font-size="7.3" letter-spacing="1">• NON-BIO •</text>
     <g font-size="12" letter-spacing=".85"><text x="81" y="222">LAUNDRY</text><text x="81" y="236">LIQUID</text></g>
-    <text x="81" y="256" font-size="6" letter-spacing=".85">ECOVER ZERO</text>
+    <text x="81" y="256" font-size="4.4" letter-spacing=".16">• ZERO% FRAGRANCE &amp; ENZYMES •</text>
   </g>
 </svg>
