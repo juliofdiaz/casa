@@ -143,6 +143,13 @@ dialog h2 { font-size: 1.75rem; }
   width: auto;
   aspect-ratio: 570 / 372;
 }
+.maker.wide {
+  width: clamp(78px, 23vw, 118px);
+  height: auto;
+  aspect-ratio: 176 / 28;
+}
+.kind:has(.wide) { letter-spacing: .1em; }
+.kind:has(.wide) .qualifier::before { width: clamp(12px, 3.8vw, 24px); }
 .qualifier::before {
   content: "";
   width: clamp(14px, 4.8vw, 28px);
@@ -156,6 +163,7 @@ h1 {
   margin: clamp(12px, 3.5vw, 18px) 0 clamp(8px, 2.3vw, 12px) -.035em;
 }
 .summary { color: var(--text); font-size: .94rem; }
+.kind:has(.wide) ~ .summary { font-size: 1.04rem; }
 .external, .back {
   display: inline-flex;
   align-items: center;
@@ -192,6 +200,8 @@ section p + p { margin-top: 11px; }
 .formula { list-style: disc; padding-left: 18px; font-size: .95rem; overflow-wrap: anywhere; }
 .formula li { break-inside: avoid; margin-bottom: 5px; }
 .formula li::marker { color: var(--olive); font-size: .8em; }
+.ingredient-key { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 0 0 16px; font-size: .875rem; }
+.ingredient-key sup, .formula sup { font-size: .82em; line-height: 0; color: var(--olive); font-weight: 700; }
 footer { border-top: 1px solid var(--rule); padding: 12px 0 26px; }
 footer, .source { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; }
 .source { width: 100%; gap: 0 14px; }
@@ -232,6 +242,10 @@ footer .external, .back, .source { font-size: .85rem; }
   main h2 .icon { width: 27px; height: 27px; }
   footer { padding-block: 20px; }
 }
+@media screen and (min-width: 850px) {
+  main:has(.ingredient-key) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: min(5vw, 64px); }
+  .ingredient-key + .formula { columns: 2; column-gap: 30px; }
+}
 @media (scripting: none) {
   .actions, #copy-ufi { display: none; }
 }
@@ -245,6 +259,7 @@ footer .external, .back, .source { font-size: .85rem; }
   .identity { gap: 20pt; padding-block: 0 12pt; justify-content: flex-start; border: 0; }
   .drawing { width: 46pt; }
   .maker { height: 17pt; }
+  .maker.wide { width: 75pt; height: auto; }
   .qualifier::before { border-top: .5pt solid currentColor; }
   h1 { font-size: 24pt; margin-block: 7pt 5pt; }
   .kind { font-size: 10pt; }
@@ -256,4 +271,7 @@ footer .external, .back, .source { font-size: .85rem; }
   .formula li { margin-bottom: 2pt; }
   footer .source { width: 100%; }
   footer .source .external::after { content: " · " attr(href); }
+  footer .source:has(.external + .external) { display: grid; gap: 6pt; justify-content: start; }
+  footer .source:has(.external + .external) a { display: block; min-height: 0; }
+  footer .source:has(.external + .external) a::after { content: attr(href); display: block; font-size: 8pt; overflow-wrap: anywhere; }
 }
