@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 350" fill="none">
+  <title>Mango &amp; Fig multi-surface cleaner in a refillable trigger bottle</title>
+  <defs>
+    <!-- Single-ink outline from the UK Neat wordmark. Shared with the heading and labels. -->
+    <symbol id="maker" viewBox="0 0 3380 982">
+      <path fill="currentColor" fill-rule="evenodd" d="M2737 342C2738 715 2737 688 2743 724C2758 815 2801 884 2871 929C2884 937 2912 950 2928 956C2961 969 3000 977 3042 980C3061 982 3116 981 3132 979C3159 975 3181 970 3204 963C3254 948 3303 924 3340 894C3352 885 3372 865 3377 858L3380 853L3298 769C3253 723 3216 685 3216 685C3216 685 3212 688 3208 692C3187 713 3155 730 3125 736C3112 738 3084 738 3070 735C3022 725 2992 694 2982 646C2981 637 2981 627 2981 506L2981 375L3094 375L3208 375L3208 265L3208 156L3094 156L2980 156L2980 78L2980 0L2858 0L2737 0L2737 342ZM1296 122C1224 125 1154 146 1095 183C1012 233 950 311 919 408C898 469 891 542 900 608C915 734 982 842 1085 911C1139 946 1200 969 1271 978C1290 981 1343 982 1366 980C1472 972 1568 934 1645 868C1667 849 1709 803 1706 801C1706 801 1660 773 1604 739L1503 677L1493 686C1468 708 1443 723 1412 733C1368 747 1322 749 1280 736C1248 727 1221 712 1199 689C1184 673 1171 653 1163 634L1159 624L1447 624L1735 624L1735 617C1738 590 1739 534 1737 510C1727 387 1673 276 1589 209C1541 170 1488 145 1423 132C1386 124 1338 120 1296 122ZM1354 349C1377 352 1399 358 1419 369C1436 377 1445 384 1458 397C1477 416 1489 437 1491 455L1491 461L1320 461L1149 461L1153 452C1175 402 1217 367 1271 353C1297 346 1323 345 1354 349ZM2176 122C2086 127 2001 162 1934 220C1919 233 1894 259 1882 274C1832 336 1801 411 1791 493C1786 531 1786 575 1791 616C1806 736 1862 838 1948 903C2007 947 2075 972 2154 980C2176 982 2224 981 2243 979C2306 970 2359 948 2402 913C2407 909 2411 906 2412 906C2412 906 2412 916 2412 929L2412 952L2535 952L2658 952L2658 546L2658 141L2535 141L2412 141L2412 172L2412 203L2402 194C2362 160 2315 137 2266 128C2240 122 2205 120 2176 122ZM2233 347C2291 351 2342 379 2379 424C2429 487 2438 575 2400 647C2384 677 2359 705 2330 723C2270 762 2191 767 2128 735C2065 703 2023 644 2015 573C2013 558 2014 530 2017 515C2025 472 2046 434 2077 404C2111 371 2156 351 2203 347C2218 346 2218 346 2233 347ZM462 124C386 130 328 152 278 194L269 202L268 172L268 141L134 141L0 141L0 546L0 952L134 952L267 952L267 730C267 597 267 501 268 491C272 426 293 383 333 356C372 331 432 324 480 340C501 347 519 358 535 374C556 395 567 419 573 456C574 466 574 487 575 709L575 952L709 952L842 952L842 700C842 562 841 447 841 445C840 443 840 436 839 429C836 395 826 354 814 324C785 250 735 194 667 160C630 142 591 131 545 125C530 124 478 123 462 124Z"/>
+    </symbol>
+    <linearGradient id="aluminium">
+      <stop stop-color="#9e9887"/><stop offset=".04" stop-color="#d8d1be"/>
+      <stop offset=".16" stop-color="#ece7d9"/><stop offset=".34" stop-color="#fffcf4"/>
+      <stop offset=".53" stop-color="#f0ebdf"/><stop offset=".74" stop-color="#e0d8c6"/>
+      <stop offset=".92" stop-color="#b6ae9a"/><stop offset=".975" stop-color="#d5cebd"/>
+      <stop offset="1" stop-color="#b6ad98"/>
+    </linearGradient>
+    <linearGradient id="enamel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#807f71"/><stop offset=".06" stop-color="#4b4e43"/>
+      <stop offset=".22" stop-color="#35382f"/><stop offset=".82" stop-color="#25281f"/>
+      <stop offset="1" stop-color="#12150f"/>
+    </linearGradient>
+    <linearGradient id="thread">
+      <stop stop-color="#181a15"/><stop offset=".27" stop-color="#5e6054"/>
+      <stop offset=".5" stop-color="#36392e"/><stop offset=".85" stop-color="#1c1e19"/>
+      <stop offset="1" stop-color="#494a40"/>
+    </linearGradient>
+    <linearGradient id="paper">
+      <stop stop-color="#dcd9cc"/><stop offset=".18" stop-color="#faf8ee"/>
+      <stop offset=".42" stop-color="#fffef9"/><stop offset=".8" stop-color="#faf8ee"/>
+      <stop offset="1" stop-color="#dedbcf"/>
+    </linearGradient>
+    <pattern id="rib" width="3.6" height="5" patternUnits="userSpaceOnUse">
+      <path d="M.7 0v5" stroke="#fefbf4" opacity=".6" stroke-width=".8"/>
+    </pattern>
+    <pattern id="hatch" width="4" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-34)">
+      <path d="M0 1h4" stroke="#5a574a" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <ellipse cx="82" cy="338" rx="75" ry="5" fill="url(#hatch)" opacity=".5"/>
+  <ellipse cx="82" cy="336" rx="54" ry="4.5" fill="#373a31" opacity=".22"/>
+  <g stroke="#292c24" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Trigger, piston and adjustable nozzle. -->
+    <path d="M42 36h36v32H62l-7-14H42Z" fill="url(#thread)" stroke-width="2"/>
+    <path d="M40 32h18l-3 21c-2 22-17 42-40 50-3 1-6-3-4-5 19-18 25-35 26-51Z" fill="url(#enamel)" stroke-width="2"/>
+    <path d="M43 44q-4 32-24 51M57 46l6 12" stroke="#d2d2c6" stroke-width="1.3"/>
+    <path d="M67 49h34v28H67Z" fill="url(#thread)" stroke-width="2"/>
+    <path d="M21 15C48 13 74 2 105 6c23 3 38 14 49 29 3 5 0 9-5 8-28-7-38-1-48 14H68L53 39H21Z" fill="url(#enamel)" stroke-width="2.2"/>
+    <path d="M27 18C60 16 80 6 108 10q23 3 37 20M28 35h26m19 18h24" stroke="#ede9da" opacity=".8" stroke-width="1.25"/>
+    <path d="M57 36q55-15 90 0M69 47h28" stroke="#171a14" stroke-width="1.1"/>
+    <path d="M9 14h15v27H9q-4 0-4-4V18q0-4 4-4Z" fill="url(#enamel)" stroke-width="2"/>
+    <path d="M8 18h13M8 23h12M8 34h12m-12 4h13M29 17v19" stroke="#bbbcae" stroke-width="1.1"/>
+    <path d="M71 60h26M67 64h34" stroke="#d8d5c7" opacity=".6" stroke-width=".9"/>
+    <path d="M59 73q0-4 5-5 20-2 40 0 5 1 5 5v22H59Z" fill="url(#thread)" stroke-width="2.2"/>
+    <path d="M60 72q24-2 48 0v19q-24-2-48 0Z" fill="url(#rib)" stroke="none"/>
+    <path d="M64 71q19-2 35-.8M62 92q31-2 44 0" stroke="#fffef5" opacity=".7"/>
+    <!-- Powder-coated shoulder and rolled base. -->
+    <path d="M63 95h42v4c0 5 12 5 23 13 12 8 14 19 14 30v178q0 14-12 16-44 5-92 0-12-2-12-16V142q0-20 14-30c10-8 23-8 23-13Z" fill="url(#aluminium)" stroke-width="2.2"/>
+    <path d="M63 99q20 2 42 0M34 130q4-14 25-21m51 0q19 5 24 21" stroke-width="1.05"/>
+    <path d="M105 103q33 9 33 35v177q0 12-11 14c3-8 3-18 3-29V146q0-30-25-43Z" fill="url(#hatch)" stroke="none" opacity=".68"/>
+    <path d="M56 113q-15 7-15 29v172M64 109l4-2" stroke="#fff" stroke-width="4" opacity=".84"/>
+    <path d="M29 322q1 9 13 10 43 4 84 0 11-1 13-10M43 335q41 4 82 0" stroke-width="1.3"/>
+    <path d="M36 154q48-4 96 0v112q-48 5-96 0Z" fill="url(#paper)" stroke-width="1.1"/>
+  </g>
+  <use href="#maker" color="#414d2f" x="69" y="168" width="30" height="8.72"/>
+  <path d="M52 203h64m-64 36h64" stroke="#30342b" stroke-width="1.2"/>
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle" fill="#242620">
+    <text x="84" y="193" font-size="6.8" letter-spacing=".61">• MULTI-SURFACE •</text>
+    <g font-size="12.5" letter-spacing="1.08"><text x="84" y="218">ANTI-BAC</text><text x="84" y="232">CLEANER</text></g>
+    <text x="84" y="255" font-size="5.3" letter-spacing=".16">• MANGO &amp; FIG · DILUTED SPRAY •</text>
+  </g>
+</svg>

@@ -148,6 +148,10 @@ dialog h2 { font-size: 1.75rem; }
   height: auto;
   aspect-ratio: 176 / 28;
 }
+.maker.wordmark {
+  height: clamp(15px, 4.4vw, 20px);
+  aspect-ratio: auto;
+}
 .kind:has(.wide) { letter-spacing: .1em; }
 .kind:has(.wide) .qualifier::before { width: clamp(12px, 3.8vw, 24px); }
 .qualifier::before {
@@ -182,6 +186,16 @@ main h2 .icon { color: var(--olive); width: 25px; height: 25px; stroke-width: 1.
 section p, .formula { color: var(--text); line-height: 1.54; text-wrap: pretty; }
 section p + p { margin-top: 11px; }
 .warning { font-weight: 700; color: var(--chestnut); }
+section h3 {
+  margin: 19px 0 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  font: 400 1.25rem/1.25 var(--serif);
+  letter-spacing: -.025em;
+}
+section h3 + p strong { color: var(--chestnut); }
+.formula-intro { margin-bottom: 12px; }
+.formula + p { margin-top: 14px; }
 .identifier {
   display: flex;
   align-items: center;
