@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 350" fill="none">
+  <title>Green Tea &amp; Bergamot hand wash in a sage foaming dispenser</title>
+  <defs>
+    <!-- Original Neat outline shared by the two product guides and paper labels. -->
+    <symbol id="maker" viewBox="0 0 3380 982">
+      <path fill="currentColor" fill-rule="evenodd" d="M2737 342C2738 715 2737 688 2743 724C2758 815 2801 884 2871 929C2884 937 2912 950 2928 956C2961 969 3000 977 3042 980C3061 982 3116 981 3132 979C3159 975 3181 970 3204 963C3254 948 3303 924 3340 894C3352 885 3372 865 3377 858L3380 853L3298 769C3253 723 3216 685 3216 685C3216 685 3212 688 3208 692C3187 713 3155 730 3125 736C3112 738 3084 738 3070 735C3022 725 2992 694 2982 646C2981 637 2981 627 2981 506L2981 375L3094 375L3208 375L3208 265L3208 156L3094 156L2980 156L2980 78L2980 0L2858 0L2737 0L2737 342ZM1296 122C1224 125 1154 146 1095 183C1012 233 950 311 919 408C898 469 891 542 900 608C915 734 982 842 1085 911C1139 946 1200 969 1271 978C1290 981 1343 982 1366 980C1472 972 1568 934 1645 868C1667 849 1709 803 1706 801C1706 801 1660 773 1604 739L1503 677L1493 686C1468 708 1443 723 1412 733C1368 747 1322 749 1280 736C1248 727 1221 712 1199 689C1184 673 1171 653 1163 634L1159 624L1447 624L1735 624L1735 617C1738 590 1739 534 1737 510C1727 387 1673 276 1589 209C1541 170 1488 145 1423 132C1386 124 1338 120 1296 122ZM1354 349C1377 352 1399 358 1419 369C1436 377 1445 384 1458 397C1477 416 1489 437 1491 455L1491 461L1320 461L1149 461L1153 452C1175 402 1217 367 1271 353C1297 346 1323 345 1354 349ZM2176 122C2086 127 2001 162 1934 220C1919 233 1894 259 1882 274C1832 336 1801 411 1791 493C1786 531 1786 575 1791 616C1806 736 1862 838 1948 903C2007 947 2075 972 2154 980C2176 982 2224 981 2243 979C2306 970 2359 948 2402 913C2407 909 2411 906 2412 906C2412 906 2412 916 2412 929L2412 952L2535 952L2658 952L2658 546L2658 141L2535 141L2412 141L2412 172L2412 203L2402 194C2362 160 2315 137 2266 128C2240 122 2205 120 2176 122ZM2233 347C2291 351 2342 379 2379 424C2429 487 2438 575 2400 647C2384 677 2359 705 2330 723C2270 762 2191 767 2128 735C2065 703 2023 644 2015 573C2013 558 2014 530 2017 515C2025 472 2046 434 2077 404C2111 371 2156 351 2203 347C2218 346 2218 346 2233 347ZM462 124C386 130 328 152 278 194L269 202L268 172L268 141L134 141L0 141L0 546L0 952L134 952L267 952L267 730C267 597 267 501 268 491C272 426 293 383 333 356C372 331 432 324 480 340C501 347 519 358 535 374C556 395 567 419 573 456C574 466 574 487 575 709L575 952L709 952L842 952L842 700C842 562 841 447 841 445C840 443 840 436 839 429C836 395 826 354 814 324C785 250 735 194 667 160C630 142 591 131 545 125C530 124 478 123 462 124Z"/>
+    </symbol>
+    <linearGradient id="sage">
+      <stop stop-color="#747f67"/><stop offset=".055" stop-color="#b4bda7"/>
+      <stop offset=".16" stop-color="#c2cbb5"/><stop offset=".33" stop-color="#d7ddca"/>
+      <stop offset=".51" stop-color="#c6cfb9"/><stop offset=".73" stop-color="#a9b59a"/>
+      <stop offset=".92" stop-color="#869176"/><stop offset=".97" stop-color="#9eaa8b"/>
+      <stop offset="1" stop-color="#7a856e"/>
+    </linearGradient>
+    <linearGradient id="pump">
+      <stop stop-color="#131611"/><stop offset=".13" stop-color="#34392f"/>
+      <stop offset=".29" stop-color="#636659"/><stop offset=".45" stop-color="#42463b"/>
+      <stop offset=".76" stop-color="#22241e"/><stop offset=".93" stop-color="#171914"/>
+      <stop offset="1" stop-color="#414337"/>
+    </linearGradient>
+    <linearGradient id="spout" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#606356"/><stop offset=".18" stop-color="#4b4f44"/>
+      <stop offset=".57" stop-color="#363a30"/><stop offset="1" stop-color="#161914"/>
+    </linearGradient>
+    <linearGradient id="paper">
+      <stop stop-color="#dcdace"/><stop offset=".18" stop-color="#faf8f0"/>
+      <stop offset=".46" stop-color="#fffef9"/><stop offset=".8" stop-color="#faf8ee"/>
+      <stop offset="1" stop-color="#dedbcf"/>
+    </linearGradient>
+    <pattern id="flute" width="3.4" height="6" patternUnits="userSpaceOnUse">
+      <path d="M.6 0v6" stroke="#f4f4e7" stroke-width=".7" opacity=".44"/>
+    </pattern>
+    <pattern id="hatch" width="4" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-34)">
+      <path d="M0 1h4" stroke="#42493b" stroke-width=".7"/>
+    </pattern>
+  </defs>
+  <ellipse cx="83" cy="338" rx="76" ry="5" fill="url(#hatch)" opacity=".48"/>
+  <ellipse cx="83" cy="336" rx="59" ry="4.5" fill="#353b2e" opacity=".26"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke="#272c23">
+    <!-- Broad foaming pump with an inset outlet and raised plunger. -->
+    <path d="M68 35h30v38H68Z" fill="url(#pump)" stroke-width="2"/>
+    <path d="M74 39v24m3-20v19" stroke="#c3c6b9" opacity=".83"/>
+    <path d="M63 61q20-2 40 0v14H63Z" fill="url(#pump)" stroke-width="1.8"/>
+    <path d="M15 31v10q6 2 14 0v-9Z" fill="url(#pump)" stroke-width="1.5"/>
+    <path d="M10 32V20q0-3 6-4L61 7q16-3 42-1 9 1 9 7v19q0 7-7 8-23 3-44 0-5-1-6-6l-1-6-23 5-2 3-15-1q-4 0-4-3Z" fill="url(#spout)" stroke-width="2.2"/>
+    <path d="m15 20 46-10q16-3 41-1m-85 22 34-6m8-6v11q0 5 4 6" stroke="#dcddd4" stroke-width="1.15" opacity=".76"/>
+    <path d="M63 16q23 3 45 0M64 37q20 2 40 0" stroke="#1d201a" stroke-width="1.3"/>
+    <path d="M49 74q0-5 6-6 28-3 56 0 6 1 6 6v26H49Z" fill="url(#pump)" stroke-width="2"/>
+    <path d="M50 75q33-3 66 0v20q-33-2-66 0Z" stroke="none" fill="url(#flute)"/>
+    <path d="M55 72q20-2 44-1M52 97q26-2 62 0M65 64h34" stroke="#f5f4e7" opacity=".6" stroke-width="1.2"/>
+    <!-- Short powder-coated aluminium bottle. -->
+    <path d="M55 100h56v7q0 4 9 6c19 5 26 17 26 34v174q0 13-13 15c-26 4-74 4-100 0q-13-2-13-15V147c0-17 7-29 26-34q9-2 9-6Z" fill="url(#sage)" stroke-width="2.3"/>
+    <path d="M55 105q28 2 56 0M26 139q2-15 25-22m64 0q21 6 24 20" stroke-width="1.12"/>
+    <path d="M112 114q29 9 29 33v168q0 12-10 15c2-6 3-13 3-24V148q0-24-22-34Z" fill="url(#hatch)" stroke="none" opacity=".58"/>
+    <path d="M56 117q-17 9-17 32v165" stroke="#f3f5e9" stroke-width="6.5" opacity=".42"/>
+    <path d="M47 127q-4 5-4 19M34 139q-2 7-2 16v151M133 147v165" stroke="#faf9f1" opacity=".55" stroke-width="1.4"/>
+    <path d="M23 322q1 9 13 10 47 5 94 0 11-1 13-10M38 336q45 4 90 0" stroke-width="1.3"/>
+    <path d="M30 158q53-5 106 0v121q-53 5-106 0Z" fill="url(#paper)" stroke-width="1.1"/>
+  </g>
+  <use href="#maker" color="#414d2f" x="67.7" y="173" width="30.6" height="8.9"/>
+  <path d="M48 211h70m-70 39h70" stroke="#31352b" stroke-width="1.2"/>
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle" fill="#242620">
+    <text x="83" y="200" font-size="7.3" letter-spacing=".78">• FOAMING •</text>
+    <g font-size="14" letter-spacing="1.36"><text x="83" y="227">HAND</text><text x="83" y="242">WASH</text></g>
+    <text x="83" y="267" font-size="6.2" letter-spacing=".24">• GREEN TEA &amp; BERGAMOT •</text>
+  </g>
+</svg>

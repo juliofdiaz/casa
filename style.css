@@ -257,8 +257,8 @@ footer .external, .back, .source { font-size: .85rem; }
   footer { padding-block: 20px; }
 }
 @media screen and (min-width: 850px) {
-  main:has(.ingredient-key) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: min(5vw, 64px); }
-  .ingredient-key + .formula { columns: 2; column-gap: 30px; }
+  main:has(.formula li:nth-child(14)) { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: min(5vw, 64px); }
+  .formula:has(li:nth-child(14)) { columns: 2; column-gap: 30px; }
 }
 @media (scripting: none) {
   .actions, #copy-ufi { display: none; }
