@@ -1,0 +1,193 @@
+/* Arbour, the Casa website identity. Loaded on screens only. */
+@font-face { font-family:"Cormorant Garamond"; src:url(assets/cormorant/cormorant.woff2) format("woff2"); font-weight:300 700; font-display:swap; }
+:root {
+  --sienna:#bb7125;
+  --buff:#ebd3a2;
+  --moss:#6b7140;
+  --slate:#34454c;
+}
+[data-face^="cormorant"] { --serif:"Cormorant Garamond",Georgia,serif; --weight:500; }
+[data-face^="cormorant"] :is(h1,h2,h3,.brand,#library strong) {
+  letter-spacing:-.016em;
+  font-size-adjust:.462;
+  font-weight:var(--weight);
+}
+
+:root:is([data-tone="light"],[data-tone="slate"],[data-tone="ivory"]) {
+  --deep:var(--slate); --ink:var(--slate); --text:var(--slate); --olive:var(--moss);
+  --rule:var(--buff); --chestnut:var(--slate);
+}
+:is([data-tone="light"],[data-tone="slate"],[data-tone="ivory"]) .divider,
+:is([data-tone="light"],[data-tone="slate"],[data-tone="ivory"]) .qualifier::before { background:var(--sienna); }
+:is([data-tone="light"],[data-tone="slate"],[data-tone="ivory"]) :is(.qualifier,.brand) { color:var(--slate); }
+:is([data-tone="light"],[data-tone="slate"],[data-tone="ivory"]) .formula li::marker { color:var(--sienna); }
+:is([data-tone="light"],[data-tone="slate"],[data-tone="ivory"]) .maker { color:var(--moss); fill:currentColor; }
+:is([data-tone="light"],[data-tone="slate"],[data-tone="ivory"]) .warning { color:var(--slate); }
+:is([data-tone="light"],[data-tone="slate"],[data-tone="ivory"]) main h2 .icon { color:var(--moss); }
+[data-tone="ivory"] :is(.mast,.product-line),[data-tone="ivory"] .identity[data-ribbon] .product-line {
+  --ribbon-bg:var(--buff);
+  background:var(--buff);
+  box-shadow:0 0 0 100vmax var(--buff);
+  clip-path:inset(0 -100vmax);
+}
+[data-tone="ivory"] .mast { border-color:var(--sienna); }
+[data-tone="ivory"] .mast button:hover { color:#283637; text-decoration:underline; }
+[data-tone="ivory"] .product-line { border-bottom:none; }
+[data-tone="ivory"] .identity[data-ribbon="compact"] .product-line { border-color:var(--sienna); }
+[data-tone="ivory"] #safety { border-top:0; }
+
+.brand { flex-shrink:1; min-width:0; }
+.brand img { height:42px; width:auto; max-width:min(40vw, 158px); object-fit:contain; object-position:left center; }
+.actions { flex:none; }
+@media (min-width:520px) {
+  .brand img { height:48px; max-width:175px; }
+}
+@media (max-width:365px) {
+  .brand img { max-width:35vw; }
+}
+
+/* Keep the original home link and the actual rose in the combined SVG.
+   The mask falls in the gap between flower and lettering. */
+.mast[data-pin] {
+  --fold:0;
+  --letters:clamp(0, 1 - 2 * var(--fold), 1);
+  --rose-cut:23%;
+  --logo-width:min(40vw, 158px);
+  --rose-width:159px; /* 32px rose at the proportions of Arbour */
+  --logo-top:9.5px;
+  position:relative;
+  border:0;
+  padding-bottom:1px;
+}
+[data-tone="ivory"] .mast[data-pin] {
+  /* Extend the field to the edges without clipping the fixed flower. */
+  clip-path:none;
+  box-shadow:none;
+  border-image:linear-gradient(var(--buff),var(--buff)) fill 0 / 0 / 0 100vmax;
+}
+.mast[data-pin]::after {
+  content:"";
+  position:absolute;
+  inset:auto 0 0;
+  height:1px;
+  background:var(--rule);
+  opacity:clamp(0, 1 - 4 * var(--fold), 1);
+}
+[data-tone="ivory"] .mast[data-pin]::after { background:var(--sienna); }
+.mast[data-pin] .actions {
+  margin-left:auto;
+  opacity:clamp(0, 1.2 - 1.6 * var(--fold), 1);
+}
+.mast[data-pin] .actions:focus-within { opacity:1; }
+.mast[data-pin] .brand {
+  position:fixed;
+  z-index:3;
+  top:calc(var(--logo-top) * (1 - var(--fold)) + (var(--compact-height, 64px) / 2 - 22px) * var(--fold));
+  left:calc((100% - var(--page-width)) / 2);
+  width:calc(44px + (var(--logo-width) - 44px) * var(--letters));
+  height:44px;
+}
+.mast[data-pin] .brand img {
+  --grow:max(0, 2 * var(--fold) - 1);
+  --letter-mask:linear-gradient(to right, black var(--rose-cut), rgb(0 0 0 / var(--letters)) var(--rose-cut));
+  flex:none;
+  max-width:none;
+  width:calc(var(--logo-width) + max(0px, var(--rose-width) - var(--logo-width)) * var(--grow));
+  -webkit-mask-image:var(--letter-mask);
+  mask-image:var(--letter-mask);
+  pointer-events:none;
+}
+@media (max-width:365px) {
+  .mast[data-pin] { --logo-width:35vw; }
+}
+@media (min-width:520px) {
+  .mast[data-pin] { --logo-width:175px; --logo-top:15.5px; }
+}
+
+/* Make space beside the flower while the navigation scrolls off. The
+   bottle ends this first movement exactly where the ribbon starts. */
+.mast[data-pin] ~ main .identity {
+  --shrink:.33;
+  --inset:clamp(48px, 14vw, 58px);
+}
+.mast[data-pin] ~ main .identity:not([data-ribbon]) .drawing {
+  transform-origin:right center;
+  transform:scale(calc(1 - var(--shrink) * var(--fold, 0)));
+}
+.mast[data-pin] ~ main .identity[data-ribbon="compact"] .product-line {
+  padding-left:var(--inset);
+  gap:10px;
+}
+.mast[data-pin] ~ main .identity[data-ribbon="compact"] .kind { position:absolute; }
+[data-tone="ivory"] .mast[data-pin] ~ main .identity[data-ribbon="moving"] .product-line {
+  border-bottom-color:rgb(187 113 37 / clamp(0, 1 - 6 * var(--open), 1));
+}
+@media (prefers-reduced-motion:no-preference) {
+  /* Transform the measured open layout to its final positions. Resizing
+     the type at each scroll step would change wrapping partway through. */
+  .mast[data-pin] ~ main .identity[data-ribbon="moving"] {
+    /* Leave room for the second line until its last word has faded. */
+    & .product-line {
+      --join:clamp(0, (var(--closed) - .5) * 3, 1);
+      --shift:calc((1 - var(--join)) * var(--closed) * var(--extra-end)
+        - var(--join) * var(--open) * var(--extra-start));
+    }
+    & :is(.drawing, .kind, h1, .summary) {
+      position:absolute;
+      inset:0 auto auto 0;
+      margin:0;
+      width:var(--start-width);
+      max-height:none;
+      transform-origin:top left;
+      transform:translate(
+          calc(var(--start-x) * var(--open) + var(--end-x) * var(--closed)),
+          calc(var(--start-y) * var(--open) + var(--end-y) * var(--closed))
+        ) scale(calc(var(--open) + var(--end-scale) * var(--closed)));
+    }
+    & h1 { font-size:var(--title); top:calc(-1 * var(--shift)); }
+    & .summary { font-size:var(--subtitle); line-height:1.55; top:var(--shift); }
+    & [data-reflow] {
+      --blend:clamp(0%, (var(--closed) - .46) * 800%, 100%);
+      color:color-mix(in srgb, transparent var(--blend), var(--ink));
+    }
+    & h1[data-reflow]::first-line { color:var(--ink); }
+    & [data-reflow]::after {
+      content:attr(data-reflow) / "";
+      position:absolute;
+      inset:0 auto auto 0;
+      width:var(--end-width);
+      color:var(--ink);
+      opacity:clamp(0, (var(--closed) - .58) * 8, 1);
+    }
+    & .expand-product {
+      display:grid;
+      place-items:center;
+      width:44px;
+      height:44px;
+      position:absolute;
+      right:-9px;
+      color:var(--deep);
+      opacity:clamp(0, 1 - 6 * var(--open), 1);
+    }
+  }
+}
+@media (max-width:365px) {
+  .mast[data-pin] ~ main .identity { --shrink:.4; }
+}
+@media (max-width:519px) {
+  .mast[data-pin] ~ main .identity[data-ribbon] .product-line::before {
+    content:"";
+    position:absolute;
+    left:calc(var(--inset) - 10px);
+    width:1px;
+    height:26px;
+    background:var(--sienna);
+    opacity:clamp(0, 1 - 5 * var(--open), 1);
+  }
+}
+@media (min-width:520px) {
+  .mast[data-pin] ~ main .identity[data-ribbon="compact"] .product-line { padding-right:var(--inset); }
+}
+@media (min-width:680px) {
+  .mast[data-pin] ~ main .identity { --shrink:0; }
+}

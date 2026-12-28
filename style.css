@@ -24,12 +24,13 @@
   --text: #52544c;
   --rule: #dfdfd5;
   --gutter: clamp(18px, 5.6vw, 96px);
+  --page-width: min(1040px, 100% - 2 * var(--gutter));
   --serif: Lora, Georgia, serif;
   color: var(--ink);
   background: var(--paper);
   font: 100%/1.55 "DM Sans", sans-serif;
   -webkit-text-size-adjust: 100%;
-  scroll-padding-top: 12px;
+  scroll-padding-top: calc(12px + var(--pinned, 0px));
 }
 * { box-sizing: border-box; }
 body, h1, h2, p, ul, form { margin: 0; }
@@ -62,7 +63,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.wrap { width: min(1040px, 100% - 2 * var(--gutter)); margin-inline: auto; }
+.wrap { width: var(--page-width); margin-inline: auto; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; top: -10rem; z-index: 3; padding: 12px; background: white; }
 .skip:focus { top: 0; }
@@ -115,13 +116,19 @@ dialog h2 { font-size: 1.75rem; }
 #notice:not(:empty) { padding: 12px 24px; background: var(--deep); color: white; border-radius: 6px; text-align: center; }
 
 /* Identify the contents by the household label. */
-.identity {
+.product-line {
+  position: relative;
   display: flex;
-  gap: clamp(12px, 4vw, 28px);
+  --gap: clamp(12px, 4vw, 28px);
+  --photo: clamp(74px, 22vw, 106px);
+  --title: clamp(1.8rem, 8vw, 3rem);
+  --subtitle: .94rem;
+  gap: var(--gap);
   align-items: center;
   padding-block: 24px;
 }
-.drawing { width: clamp(74px, 22vw, 106px); height: auto; flex: none; }
+.drawing { width: var(--photo); height: auto; flex: none; }
+.expand-product { display: none; }
 .kind, .name, .qualifier {
   display: flex;
   align-items: center;
@@ -161,13 +168,13 @@ dialog h2 { font-size: 1.75rem; }
   background: currentColor;
 }
 h1 {
-  font-size: clamp(1.8rem, 8vw, 3rem);
+  font-size: var(--title);
   letter-spacing: -.048em;
   line-height: 1.07;
   margin: clamp(12px, 3.5vw, 18px) 0 clamp(8px, 2.3vw, 12px) -.035em;
 }
-.summary { color: var(--text); font-size: .94rem; }
-.kind:has(.wide) ~ .summary { font-size: 1.04rem; }
+.summary { color: var(--text); font-size: var(--subtitle); }
+.product-line:has(.wide) { --subtitle: 1.04rem; }
 .external, .back {
   display: inline-flex;
   align-items: center;
@@ -224,8 +231,7 @@ footer .external, .back, .source { font-size: .85rem; }
 .back { margin-left: auto; }
 
 @media (max-width: 365px) {
-  .drawing { width: 64px; }
-  h1 { font-size: 1.68rem; }
+  .product-line { --photo: 64px; --title: 1.68rem; }
 }
 @media (min-width: 520px) {
   .mast { height: 76px; }
@@ -234,8 +240,7 @@ footer .external, .back, .source { font-size: .85rem; }
   #print { display: inline-flex; }
   .actions { gap: 5px; font-size: .94rem; }
   .divider { margin: 0 11px 0 20px; height: 22px; }
-  .identity { padding-block: 28px; gap: 36px; justify-content: center; }
-  .summary { font-size: 1rem; }
+  .product-line { padding-block: 28px; --gap: 36px; --subtitle: 1rem; justify-content: center; }
   .source { width: auto; gap: 20px; }
 }
 @media (min-width: 660px) and (max-width: 849px) {
@@ -248,8 +253,8 @@ footer .external, .back, .source { font-size: .85rem; }
     grid-template-columns: minmax(0, 1.07fr) minmax(0, 1fr);
     column-gap: clamp(40px, 6vw, 86px);
   }
-  .identity { grid-column: 1 / -1; border-bottom: 1px solid var(--rule); }
-  h1 { font-size: clamp(2.32rem, 4.1vw, 3.38rem); }
+  .identity { grid-column: 1 / -1; }
+  .product-line { border-bottom: 1px solid var(--rule); --title: clamp(2.32rem, 4.1vw, 3.38rem); }
   h2 { font-size: 1.74rem; }
   main section { border-top: none; padding-block: 34px 40px; }
   main h2 { margin-bottom: 18px; }
@@ -263,6 +268,66 @@ footer .external, .back, .source { font-size: .85rem; }
 @media (scripting: none) {
   .actions, #copy-ufi { display: none; }
 }
+@media screen {
+  body { min-height: calc(100svh + var(--travel, 0px)); }
+  /* Keep the original space in the page. Fix only the visible part, so the
+     footer never pushes it out of a short landscape viewport. */
+  .identity[data-ribbon] { height: var(--reserve); }
+  .identity[data-ribbon] .product-line {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 2;
+    width: var(--page-width);
+    margin-inline: auto;
+    --closed: calc(1 - var(--open));
+    --ribbon-bg: var(--paper);
+    /* Let enlarged or wrapped text give the line extra height if needed. */
+    min-height: max(4rem, var(--visible, 0px));
+    padding-block: 6px;
+    gap: calc(var(--open) * var(--gap) + var(--closed) * 13px);
+    background: var(--ribbon-bg);
+    box-shadow: 0 0 0 100vmax var(--ribbon-bg);
+    clip-path: inset(0 -100vmax);
+    border-bottom: 1px solid var(--rule);
+  }
+  .identity[data-ribbon] .drawing {
+    width: calc(var(--open) * var(--photo) + var(--closed) * 22px);
+  }
+  .identity[data-ribbon] .description {
+    padding-right: calc(36px * var(--closed));
+    min-width: 0;
+  }
+  .identity[data-ribbon] .kind {
+    opacity: clamp(0, var(--open) * 2 - 1, 1);
+    /* Scale the whole maker line so the lettering stays intact as it fades. */
+    max-height: calc(var(--details) * var(--open));
+    align-content: flex-start;
+    transform-origin: top left;
+    transform: scale(var(--open));
+  }
+  .identity[data-ribbon] h1 {
+    font-size: calc(var(--open) * var(--title) + var(--closed) * 1.25rem);
+    margin-block: calc(var(--open) * clamp(12px, 3.5vw, 18px))
+      calc(2px + var(--open) * (clamp(8px, 2.3vw, 12px) - 2px));
+  }
+  .identity[data-ribbon] .summary {
+    font-size: calc(var(--open) * var(--subtitle) + var(--closed) * .8125rem);
+    line-height: calc(1.3 + var(--open) * .25);
+  }
+  .identity[data-ribbon="compact"] .expand-product {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    position: absolute;
+    right: -9px;
+    color: var(--deep);
+  }
+  .expand-product:focus-visible { outline-offset: -3px; }
+  @media (min-width: 520px) {
+    .identity[data-ribbon] .description { padding-right: 0; }
+  }
+}
 @media print {
   @page { size: A4; margin: 16mm; }
   :root { --paper: white; font-size: 10pt; --text: black; }
@@ -270,7 +335,7 @@ footer .external, .back, .source { font-size: .85rem; }
   footer .icon { display: none !important; }
   .wrap { width: 100%; }
   main { display: block; }
-  .identity { gap: 20pt; padding-block: 0 12pt; justify-content: flex-start; border: 0; }
+  .product-line { gap: 20pt; padding-block: 0 12pt; justify-content: flex-start; border: 0; }
   .drawing { width: 46pt; }
   .maker { height: 17pt; }
   .maker.wide { width: 75pt; height: auto; }
